@@ -1,19 +1,47 @@
 
-# 🎮 Hangman Game Challenge
+# 📘 Assignment: Hangman
 
-Build the classic word-guessing game using Python strings, loops, and user input.
+## 🎯 Objective
 
-## � What You'll Build
+Build a command-line Hangman game in Python that lets a player guess letters to reveal a hidden word before running out of attempts. Focus on string manipulation, control flow, and user input handling.
 
-Create a Hangman game where players guess letters to reveal a hidden word before running out of attempts.
+## 📝 Tasks
 
-**Skills practiced:** String manipulation, loops, conditionals, random selection
+### 🛠️	Implement Hangman Game
 
-## ✅ Must Have's
+#### Description
+Create a playable terminal Hangman game that selects a random word, accepts single-letter guesses, shows progress, and ends with a win or loss message.
 
-Your game must:
-- Randomly select words from a predefined list
-- Accept letter guesses and show current progress (_ _ _ format)
-- Track incorrect guesses remaining
-- End when word is guessed or attempts exhausted
-- Display win/lose messages
+#### Requirements
+Completed program should:
+
+- Randomly choose a word from a predefined list
+- Display current word progress as underscores separated by spaces (e.g., _ a _ _ m a n)
+- Accept single-letter input (case-insensitive) and ignore repeated guesses
+- Track and display remaining incorrect attempts
+- End the game when the word is guessed or attempts are exhausted; reveal the word on loss
+
+#### Example
+```
+Word: _ _ _ _ _ _
+Guesses left: 6
+Enter a letter: a
+Word: _ a _ _ _ _
+Guesses left: 6
+Enter a letter: z
+Incorrect! Guesses left: 5
+...
+You win! The word was: 'python'
+```
+
+### 🛠️	Optional: Enhancements
+
+#### Description
+Add optional features to improve gameplay or code quality.
+
+#### Requirements
+
+- Add ASCII-art hangman progress
+- Support difficulty levels (e.g., word length or attempts)
+- Load words from an external file
+
