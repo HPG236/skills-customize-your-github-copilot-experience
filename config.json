@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "file-io-error-handling",
+      "title": "File I/O & Error Handling",
+      "description": "Master file operations and exception handling by building a personal note-taking app. Learn to handle FileNotFoundError, FilePermissionError, and other exceptions gracefully.",
+      "path": "assignments/file-io-error-handling",
+      "dueDate": "2026-06-17",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
